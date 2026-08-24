@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bernardo's Bakery | Freshly Baked in Maayon, Capiz</title>
+  <meta name="description" content="Stop by Bernardo's Bakery in Poblacion Ilaya, Maayon for the freshest Spanish Bread, Monay, and Pandesal.">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fredoka for headings, Nunito for body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <video id="preloader-video" src="mp4.mp4" muted playsinline></video>
+  </div>
+
+  <nav class="navbar animate-slide-up" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Bernardo's Bakery Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+        Bernardo's
+      </a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="btn btn-primary">Find Us</a>
+      </div>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content animate-slide-right">
+          <span class="hero-label">Opening Soon in Maayon, Capiz</span>
+          <h1 class="hero-title">Your Friendly Neighborhood Baker</h1>
+          <p class="hero-subtitle">Freshly baked authentic Spanish Bread, Monay, and Pandesal. Baked daily, served warm, just for you.</p>
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">See Our Menu</a>
+            <a href="#contact" class="btn btn-outline">Find Our Location</a>
+          </div>
+        </div>
+        <div class="hero-video-wrapper animate-slide-left">
+          <video src="mp4.mp4" class="hero-video" autoplay muted loop playsinline></video>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-container text-center">
+        <div class="about-content animate-slide-up">
+          <h2 class="text-primary">A Capiz Tradition</h2>
+          <p class="about-lead">At Bernardo's Bakery, we believe that great bread brings people together. Soon to open in the heart of Maayon, we are preparing to serve the community with the freshest, softest, and most authentic breads.</p>
+          
+          <div class="about-grid">
+            <div class="about-card animate-slide-up">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="about-icon"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <h3>Baked Daily</h3>
+              <p>Fresh batches out of the oven every single morning.</p>
+            </div>
+            <div class="about-card animate-slide-up">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="about-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <h3>Local Quality</h3>
+              <p>We source the best local ingredients in Capiz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="section-header text-center animate-slide-up">
+          <h2>Our Bestsellers</h2>
+          <p>The favorites that keep Maayon coming back for more.</p>
+        </div>
+        
+        <div class="menu-grid">
+          <article class="menu-item animate-fade-in">
+            <div class="menu-item-image">
+              <span class="badge badge-primary">Best Seller</span>
+              <img src="spanish_bread_accurate.jpg" alt="Authentic Filipino Spanish Bread" width="400" height="300" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3>Spanish Bread</h3>
+              <p>Oblong, tightly rolled, and coated in fine breadcrumbs. Filled with our signature sweet and buttery paste.</p>
+            </div>
+          </article>
+
+          <article class="menu-item animate-fade-in">
+            <div class="menu-item-image">
+              <img src="monay_accurate.jpg" alt="Classic Filipino Monay" width="400" height="300" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3>Monay</h3>
+              <p>Dense, slightly sweet, with its signature deep split down the middle and a beautiful glossy finish.</p>
+            </div>
+          </article>
+
+          <article class="menu-item animate-fade-in">
+            <div class="menu-item-image">
+              <span class="badge badge-accent">Morning Classic</span>
+              <img src="pandesal_accurate.jpg" alt="Freshly baked Pandesal" width="400" height="300" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3>Pandesal</h3>
+              <p>Small, rounded rolls generously coated in fine breadcrumbs. Slightly crusty outside, perfectly soft inside.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="gallery-grid">
+        <div class="gallery-item animate-fade-in">
+          <img src="bakery_process_dough.jpg" alt="Kneading Dough" width="300" height="300" loading="lazy">
+          <div class="gallery-overlay"><span>Artisan</span></div>
+        </div>
+        <div class="gallery-item animate-fade-in">
+          <img src="spanish_bread_accurate.jpg" alt="Spanish Bread" width="300" height="300" loading="lazy">
+          <div class="gallery-overlay"><span>Golden</span></div>
+        </div>
+        <div class="gallery-item animate-fade-in">
+          <img src="pandesal_accurate.jpg" alt="Pandesal" width="300" height="300" loading="lazy">
+          <div class="gallery-overlay"><span>Warm</span></div>
+        </div>
+        <div class="gallery-item animate-fade-in">
+          <img src="monay_accurate.jpg" alt="Monay" width="300" height="300" loading="lazy">
+          <div class="gallery-overlay"><span>Classic</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header text-center animate-slide-up">
+          <h2>What Locals Say</h2>
+        </div>
+        
+        <div class="testimonials-slider animate-fade-in">
+          <div class="testimonials-track">
+            <div class="testimonial">
+              <div class="stars">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p>"The best Spanish Bread in all of Capiz. It's soft and the filling is so generous!"</p>
+              <strong>Maria C.</strong>
+              <span>Maayon Resident</span>
+            </div>
+            
+            <div class="testimonial">
+              <div class="stars">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p>"I always stop by Bernardo's before work. The Monay is my absolute favorite."</p>
+              <strong>Jose R.</strong>
+              <span>Daily Customer</span>
+            </div>
+            
+            <div class="testimonial">
+              <div class="stars">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#A16207" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A16207" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p>"Nothing beats hot Pandesal from Bernardo's. Just brilliant baking."</p>
+              <strong>Elena T.</strong>
+              <span>Local Foodie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-container">
+        <div class="contact-info animate-slide-right">
+          <h2>Opening Soon!</h2>
+          <p>We are putting the final touches on our ovens. Follow us online for opening announcements!</p>
+          
+          <ul class="contact-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Poblacion Ilaya, Maayon, Capiz<br>Philippines</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              <a href="https://www.facebook.com/profile.php?id=61593387221254" target="_blank" class="contact-link">Follow us on Facebook</a>
+            </li>
+          </ul>
+        </div>
+        <div class="contact-map animate-slide-left">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3923.473523490977!2d122.9377!3d11.3917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDIzJzMwLjEiTiAxMjLCsDU2JzE1LjciRQ!5e0!3m2!1sen!2sph!4v1620000000000!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing Maayon, Capiz"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand animate-fade-in">
+        <div class="footer-logo">
+          <img src="assets/logo.jpeg" alt="Bernardo's Logo" width="40" height="40" style="border-radius:50%">
+          Bernardo's
+        </div>
+        <p>Baking happiness in Maayon, Capiz. Your friendly neighborhood baker.</p>
+      </div>
+      <div class="footer-links animate-fade-in">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.facebook.com/profile.php?id=61593387221254" target="_blank">Facebook</a></li>
+            <li><a href="#contact">Location</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Bernardo's Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
